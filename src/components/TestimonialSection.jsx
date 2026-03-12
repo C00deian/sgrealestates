@@ -4,7 +4,7 @@ import { testimonialBadge, testimonialImage } from "../data/siteData";
 export default function TestimonialSection() {
   return (
     <section className="bg-white">
-      <div className="relative mx-auto hidden h-[622px] w-full max-w-[1224px] md:block">
+      <div className="relative mx-auto hidden h-[622px] w-full max-w-[1224px] md:block border-black">
         <Reveal className="absolute left-0 top-[172px]">
           <img
             src={testimonialImage}

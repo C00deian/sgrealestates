@@ -1,15 +1,16 @@
 import Reveal from "./Reveal";
+import { Link } from "react-router-dom";
 
 function PrimaryButton({ href, children, outlined = false }) {
   return (
-    <a
-      href={href}
+    <Link
+      to={href}
       className={`flex h-[56px] items-center justify-center rounded-[28px] font-sans text-[16px] font-medium text-white transition-[color,border-color,background-color] duration-200 ease-[ease] ${
         outlined ? "border border-white bg-transparent" : "bg-transparent"
       }`}
     >
       {children}
-    </a>
+    </Link>
   );
 }
 
@@ -28,12 +29,12 @@ export default function Hero() {
           </p>
         </Reveal>
         <Reveal className="absolute left-[412px] top-[424px] w-[194px]">
-          <PrimaryButton href="#contact" outlined>
+          <PrimaryButton href="/contact" outlined>
             Contact
           </PrimaryButton>
         </Reveal>
         <Reveal className="absolute left-[618px] top-[424px] w-[194px]">
-          <PrimaryButton href="#properties">Explore</PrimaryButton>
+          <PrimaryButton href="/properties">Explore</PrimaryButton>
         </Reveal>
       </div>
       <div className="relative mx-auto h-[610px] w-[328px] md:hidden">
@@ -48,12 +49,12 @@ export default function Hero() {
           </p>
         </Reveal>
         <Reveal className="absolute left-[82px] top-[384px] w-[164px]">
-          <PrimaryButton href="#contact" outlined>
+          <PrimaryButton href="/contact" outlined>
             Contact
           </PrimaryButton>
         </Reveal>
         <Reveal className="absolute left-[82px] top-[448px] w-[164px]">
-          <PrimaryButton href="#properties">Explore</PrimaryButton>
+          <PrimaryButton href="/properties">Explore</PrimaryButton>
         </Reveal>
       </div>
     </section>

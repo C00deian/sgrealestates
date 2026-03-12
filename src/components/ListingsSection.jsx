@@ -1,14 +1,15 @@
 import Reveal from "./Reveal";
+import { Link } from "react-router-dom";
 import { listings } from "../data/siteData";
 
 function ListingButton({ children }) {
   return (
-    <a
-      href="/contact"
+    <Link
+      to="/contact"
       className="flex h-[48px] w-[160px] items-center justify-center rounded-[28px] bg-cardBlue font-sans text-[16px] font-medium text-white transition-[color,border-color,background-color] duration-200 ease-[ease]"
     >
       {children}
-    </a>
+    </Link>
   );
 }
 

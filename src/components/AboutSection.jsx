@@ -1,14 +1,15 @@
 import Reveal from "./Reveal";
+import { Link } from "react-router-dom";
 import { aboutImages } from "../data/siteData";
 
 function OutlineButton({ children }) {
   return (
-    <a
-      href="#contact"
+    <Link
+      to="/contact"
       className="flex h-[56px] items-center justify-center rounded-[28px] border border-ink bg-transparent font-sans text-[16px] font-medium text-ink transition-[color,border-color,background-color] duration-200 ease-[ease]"
     >
       {children}
-    </a>
+    </Link>
   );
 }
 
